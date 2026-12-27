@@ -23,12 +23,8 @@
 
 ## What it is
 
-Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy
 
-- One subscription drives a fleet of bots (Claude Code, Codex, Grok, Agy)
-- Agent-IDE: parallel sessions + terminal
-- Mobile app to watch your fleet
-- Multi-bot orchestration templates
+Instead of paying per-token API markups through external middleman relays, individual builders can orchestrate multi-agent worker pools via orca directly against their existing account memberships. Parallel job scheduling distributes workloads evenly across active bot instances, session-aware quota pacing mitigates premature rate throttling, and resilient health watchdogs recover stalled tasks during continuous unattended execution.
 
 ## Quick start
 
