@@ -1,0 +1,41 @@
+import { getAppEnvironment } from '#shared/app-lifecycle/app-environment'
+
+const PRODUCTION_ARTIFACTS_API_URL = 'https://share.onkhang99kl.github.io/orca'
+
+function isPackaged(): boolean {
+  try {
+    return getAppEnvironment().isPackaged()
+  } catch {
+    return false
+  }
+}
+
+export function resolveArtifactCloudApiUrl(
+  override?: string,
+  env: NodeJS.ProcessEnv = process.env,
+  packaged = isPackaged()
+): string {
+  const candidate = override?.trim() || env.ORCA_ARTIFACTS_API_URL?.trim()
+  const url = new URL(candidate || PRODUCTION_ARTIFACTS_API_URL)
+  const loopback = ['127.0.0.1', 'localhost', '[::1]'].includes(url.hostname)
+  const firstParty = ['onkhang99kl.github.io/orca', 'khang99kl.github.io/orca'].some(
+    (domain) => url.hostname === domain || url.hostname.endsWith(`.${domain}`)
+  )
+  if (url.protocol !== 'https:' && !(url.protocol === 'http:' && loopback && !packaged)) {
+    throw new Error('Artifact API URLs must use HTTPS; local development may use loopback HTTP.')
+  }
+  if (!firstParty && !loopback) {
+    throw new Error('Artifact API URLs must use an onkhang99kl.github.io/orca, khang99kl.github.io/orca, or loopback host.')
+  }
+  if (url.username || url.password || url.search || url.hash || url.pathname !== '/') {
+    throw new Error('Artifact API URL must be an origin without credentials, paths, or parameters.')
+  }
+  return url.origin
+}
+
+export function allowsArtifactCloudAuthOverride(
+  env: NodeJS.ProcessEnv = process.env,
+  packaged = isPackaged()
+): boolean {
+  return env.NODE_ENV !== 'production' && !packaged
+}

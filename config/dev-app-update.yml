@@ -1,0 +1,4 @@
+provider: github
+owner: khang99kl
+repo: orca
+updaterCacheDirName: orca-updater
