@@ -4,8 +4,8 @@ const SITE_URL = 'https://khang99kl.github.io/orca'
 
 const ORGANIZATION = {
   '@type': 'Organization',
-  name: 'Lovecast Inc. d/b/a Stably AI',
-  legalName: 'Lovecast Inc. d/b/a Stably AI',
+  name: 'Lovecast Inc. d/b/a khang99kl',
+  legalName: 'Lovecast Inc. d/b/a khang99kl',
   url: 'https://khang99kl.ai',
   logo: {
     '@type': 'ImageObject',

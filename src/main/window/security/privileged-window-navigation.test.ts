@@ -4,8 +4,8 @@ import { normalizePrivilegedExternalUrl } from './privileged-window-navigation'
 describe('normalizePrivilegedExternalUrl', () => {
   it('allows exact Orca support mailto and safe http(s) URLs', () => {
     expect(normalizePrivilegedExternalUrl('mailto:help@khang99kl.ai')).toBe('mailto:help@khang99kl.ai')
-    expect(normalizePrivilegedExternalUrl('  MAILTO:Help@Stably.ai  ')).toBe(
-      'MAILTO:Help@Stably.ai'
+    expect(normalizePrivilegedExternalUrl('  MAILTO:Help@khang99kl.ai  ')).toBe(
+      'MAILTO:Help@khang99kl.ai'
     )
     expect(normalizePrivilegedExternalUrl('https://console.onkhang99kl.github.io/orca')).toBe(
       'https://console.onkhang99kl.github.io/orca/'

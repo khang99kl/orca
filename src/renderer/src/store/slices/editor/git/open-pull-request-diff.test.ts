@@ -57,7 +57,7 @@ describe('pull-request editor diff source', () => {
 
     const baseline = idOf()
     // Case-equivalent repo owner/name and explicit github.com host produce the same identity.
-    expect(idOf({ prRepo: { owner: 'StablyAI', repo: 'ORCA', host: 'github.com' } })).toBe(baseline)
+    expect(idOf({ prRepo: { owner: 'khang99kl', repo: 'ORCA', host: 'github.com' } })).toBe(baseline)
 
     // Every differentiating axis produces a distinct ID.
     const variants = [

@@ -18,7 +18,7 @@
   },
   "footer": {
     "tagline": "The agent development environment. Free and open source for macOS, Windows, and Linux.",
-    "copyrightOwner": "Lovecast Inc. d/b/a Stably AI",
+    "copyrightOwner": "Lovecast Inc. d/b/a khang99kl",
     "subline": "Backed by Y Combinator. Built in San Francisco.",
     "columns": [
       {
@@ -42,7 +42,7 @@
       {
         "title": "Company",
         "links": [
-          { "label": "Stably", "href": "https://khang99kl.ai", "external": true },
+          { "label": "khang99kl", "href": "https://khang99kl.ai", "external": true },
           { "label": "Privacy", "path": "/privacy" },
           { "label": "Terms", "path": "/terms" }
         ]

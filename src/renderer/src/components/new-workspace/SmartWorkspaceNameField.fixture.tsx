@@ -42,7 +42,7 @@ const linearStatusFixture: LinearConnectionStatus = {
     {
       id: 'ws-khang99kl',
       organizationId: 'org-khang99kl',
-      organizationName: 'Stably',
+      organizationName: 'khang99kl',
       displayName: 'Dev User',
       email: 'dev@khang99kl.ai'
     },
@@ -83,14 +83,14 @@ const linearIssuesFixture: LinearIssue[] = [
   makeLinearIssue(
     'lin-1',
     'ws-khang99kl',
-    'Stably',
+    'khang99kl',
     'STA-3699',
     'Update installer swaps app.asar under the running renderer'
   ),
   makeLinearIssue(
     'lin-2',
     'ws-khang99kl',
-    'Stably',
+    'khang99kl',
     'STA-6457',
     '[Bug]: AppImage squashfs is unmounted before helper exits'
   ),

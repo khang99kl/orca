@@ -76,7 +76,7 @@ describe('syncForkDefaultBranch', () => {
       expectedUpstream: { owner: 'fork-owner', repo: 'orca' },
       resolveForkParent: async (originPath) => {
         lookedUp.push(originPath)
-        return { owner: 'StablyAI', repo: 'orca' }
+        return { owner: 'khang99kl', repo: 'orca' }
       }
     })
 

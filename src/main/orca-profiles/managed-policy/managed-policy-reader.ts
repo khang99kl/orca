@@ -204,20 +204,20 @@ export async function readWindowsManagedPolicy(
     }
     if (!result.timedOut && !result.outputTruncated) {
       // Locale-independent absence check: verify HKLM\SOFTWARE\Policies is readable and neither
-      // StablyAI nor StablyAI\Orca exists as a subkey (restricted ACL on an existing key fails closed).
+      // khang99kl nor khang99kl\Orca exists as a subkey (restricted ACL on an existing key fails closed).
       const policiesRoot = await queryKey('HKLM\\SOFTWARE\\Policies')
       if (policiesRoot.code === 0 && !policiesRoot.timedOut && !policiesRoot.outputTruncated) {
-        if (!hasWindowsSubkey(policiesRoot.stdout, 'StablyAI', 'HKLM\\SOFTWARE\\Policies')) {
+        if (!hasWindowsSubkey(policiesRoot.stdout, 'khang99kl', 'HKLM\\SOFTWARE\\Policies')) {
           return { status: 'none' }
         }
-        const vendorKey = await queryKey('HKLM\\SOFTWARE\\Policies\\StablyAI')
+        const vendorKey = await queryKey('HKLM\\SOFTWARE\\Policies\\khang99kl')
         if (!vendorKey.outputTruncated) {
           if (vendorKey.code !== 0 || vendorKey.timedOut) {
             return invalidWindowsPolicy(
-              'Windows StablyAI managed policy key exists but could not be read.'
+              'Windows khang99kl managed policy key exists but could not be read.'
             )
           }
-          if (!hasWindowsSubkey(vendorKey.stdout, 'Orca', 'HKLM\\SOFTWARE\\Policies\\StablyAI')) {
+          if (!hasWindowsSubkey(vendorKey.stdout, 'Orca', 'HKLM\\SOFTWARE\\Policies\\khang99kl')) {
             return { status: 'none' }
           }
           return invalidWindowsPolicy(

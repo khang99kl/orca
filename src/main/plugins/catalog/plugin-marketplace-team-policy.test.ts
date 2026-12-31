@@ -18,7 +18,7 @@ it('protects managed catalogs from both governing teams and blocks excluded sour
   const community = COMMUNITY_MARKETPLACE_GIT_SOURCE
   const communitySsh443 = {
     ...community,
-    url: 'ssh://git@ssh.github.com:443/StablyAI/orca-community-plugins.git'
+    url: 'ssh://git@ssh.github.com:443/khang99kl/orca-community-plugins.git'
   }
   const member = { ...community, url: 'https://git.example.com/member/catalog.git' }
   const internal = {

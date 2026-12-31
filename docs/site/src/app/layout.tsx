@@ -11,9 +11,9 @@ export const metadata: Metadata = {
     'Product documentation for Orca — the open-source Agent Development Environment (ADE) for running Claude Code, Codex, Gemini CLI, Cursor CLI, and other AI coding agents across isolated git worktrees.',
   metadataBase: new URL(siteUrl),
   applicationName: 'Orca',
-  authors: [{ name: 'Lovecast Inc. d/b/a Stably AI', url: 'https://khang99kl.ai' }],
-  creator: 'Lovecast Inc. d/b/a Stably AI',
-  publisher: 'Lovecast Inc. d/b/a Stably AI',
+  authors: [{ name: 'Lovecast Inc. d/b/a khang99kl', url: 'https://khang99kl.ai' }],
+  creator: 'Lovecast Inc. d/b/a khang99kl',
+  publisher: 'Lovecast Inc. d/b/a khang99kl',
   category: 'Developer Tools',
   icons: {
     icon: '/docs/favicon.ico',

@@ -2,7 +2,7 @@
 
 This repository is an adapted work.
 
-- Upstream: https://github.com/stablyai/orca (MIT License)
+- Upstream: https://github.com/khang99klai/orca (MIT License)
 - Changes: replaced author / repository / site / social links with khang99kl/orca and its landing page,
   rewrote README, added the docs landing page, removed upstream CI files.
 - Sparse checkout: upstream `mobile/`, `resources/`, `tests/`, `native/` were excluded
